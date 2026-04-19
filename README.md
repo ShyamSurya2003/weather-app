@@ -1,16 +1,29 @@
-# React + Vite
+# 🌦 Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **Weather Application** built using **React + Tailwind CSS** that provides real-time weather data, dynamic UI, and location-based forecasts.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- 🌍 Search weather by city
+- 📍 Get weather using current location
+- 🌙 Dark / Light mode toggle
+- 🌈 Dynamic background based on weather
+- 🌤 Weather icons (Clear, Clouds, Rain, Snow)
+- ⏳ Loading indicator
+- 📊 Hourly forecast preview
+- 💅 Modern glassmorphism UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ⚛️ React (Vite)
+- 🎨 Tailwind CSS
+- 🌐 OpenWeather API
+- 🚀 Vercel (Deployment)
+
+---
+
+## 📂 Project Structure
